@@ -33,3 +33,19 @@ UNSCALED inputs (`SCALE_INPUTS=False`), GPR trained on 3,000 rows, NRMSE = RMSE 
 
 ## Extra experiments (not part of the reproduction)
 Table 3 consistency check, duplicate-record check, chronological split, and a split after removing repeated records.
+
+## Dataset
+City of Boulder, Colorado: Electric Vehicle Charging Station Data (CC0 1.0, public, no registration).
+- Dataset page: https://open-data.bouldercolorado.gov/datasets/95992b3938be4622b07f0b05eba95d4c_0/explore
+- Data dictionary: https://webappsprod.bouldercolorado.gov/opendata/ev_datadictionary.csv
+- The CSV is not stored in this repo. The version used here has 148,136 rows and 17 columns,
+  SHA-256 `f1f620bb616fa6c0f9382c214c90d491fd1ac085373ffd37643008ae6fe6869a` (see `logs/checksum.txt`).
+
+## Repo layout
+Results, logs and figures are sorted into `results/`, `logs/` and `figures/`. The notebook itself writes all of them
+into a single `OUT_DIR`.
+
+## Headline results (seed 42)
+Nine of eleven models match the paper's Table 3 within 0.0012 in R2 (Extra Trees: R2 0.9596 vs 0.9592, MAE 0.5876 vs 0.5888).
+The paper's GPR row could not be reproduced, and MLP matches only at seed 42 (unstable across seeds).
+See `results/comparison_reported_vs_reproduced.csv`.
