@@ -49,3 +49,8 @@ into a single `OUT_DIR`.
 Nine of eleven models match the paper's Table 3 within 0.0012 in R2 (Extra Trees: R2 0.9596 vs 0.9592, MAE 0.5876 vs 0.5888).
 The paper's GPR row could not be reproduced, and MLP matches only at seed 42 (unstable across seeds).
 See `results/comparison_reported_vs_reproduced.csv`.
+
+## Note on the saved outputs
+`AIC354_Lab4_Reproduction.ipynb` includes the outputs of the original Colab session. The first full pass used standardised inputs;
+KNN, Ridge, Lasso and MLP (and SVR, run separately) were then re-run with unscaled inputs, which match the paper. The final
+numbers in `results/` are the unscaled ones.
