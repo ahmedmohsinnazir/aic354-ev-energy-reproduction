@@ -6,7 +6,7 @@ Reproduces the comparison of 11 regression models for predicting EV charging-ses
 on the City of Boulder "Electric Vehicle Charging Station Data" (CC0, 148,136 rows).
 
 ## How to run (Google Colab, CPU is enough)
-1. Open `AIC354_Lab4_Reproduction_FINAL.ipynb` in Colab.
+1. Open `AIC354_Lab4_Reproduction.ipynb` in Colab.
 2. (Optional, recommended) mount Google Drive in a first cell and set `OUT_DIR` in the config cell
    to a Drive folder, so results survive a runtime reset.
 3. Run all cells top to bottom. Upload the Boulder CSV when asked (or place it in `/content`).
