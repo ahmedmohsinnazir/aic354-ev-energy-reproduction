@@ -1,6 +1,6 @@
-# AIC354 Lab 4 – Reproduction of Hussain et al. (2025), Scientific Reports 15:16124
+# AIC354 Lab: Reproduction of Hussain et al. (2025), Scientific Reports 15:16124
 
-Student: Ahmed Mohsin Nazir · FA24-BCS-143
+Ahmed Mohsin Nazir · FA24-BCS-143
 
 Reproduces the comparison of 11 regression models for predicting EV charging-session energy (kWh)
 on the City of Boulder "Electric Vehicle Charging Station Data" (CC0, 148,136 rows).
