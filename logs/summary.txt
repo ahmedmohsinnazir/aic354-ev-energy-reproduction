@@ -1,0 +1,6 @@
+Reproduction summary
+Seed: 42 | split: 80/20 random | rows used: 140316 (train 112252, test 28064)
+Best model (mine): Extra Trees  R2=0.9596  MAE=0.5876
+Paper best: Extra Trees R2=0.9592 MAE=0.5888
+Type of result: approximation (hyperparameters, seed and scaling are not reported in the paper).
+GPR: trained on 3000 rows, tested on 28064 rows (documented deviation).

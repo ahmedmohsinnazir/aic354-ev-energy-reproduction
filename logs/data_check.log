@@ -1,0 +1,9 @@
+SHA-256: f1f620bb616fa6c0f9382c214c90d491fd1ac085373ffd37643008ae6fe6869a
+Rows: 148136 (paper: 148,136) | Columns: 17 (expected 17)
+Columns: ['Station_Name', 'Address', 'City', 'State_Province', 'Zip_Postal_Code', 'Start_Date___Time', 'Start_Time_Zone', 'End_Date___Time', 'End_Time_Zone', 'Total_Duration__hh_mm_ss_', 'Charging_Time__hh_mm_ss_', 'Energy__kWh_', 'GHG_Savings__kg_', 'Gasoline_Savings__gallons_', 'Port_Type', 'ObjectID', 'ObjectId2']
+Rows with invalid start/end date: 7820 (paper: 7,820) -> remaining 140316
+Start date range: 2018-01-01 17:49:00 to 2023-11-30 23:27:00
+Port types: {'Level 2': 148136} | stations: 50
+Energy stats  mean=8.46 std=8.87 median=6.22 max=92.69  (paper Table 2: 8.46 / 8.87 / 6.22 / 92.69)
+Rows after cleaning: 140316 (expected 140,316); extra rows dropped for unparsable durations/target: 0
+Target range used for NRMSE: 92.69 kWh | features: ['Total_Duration__seconds', 'Charging_Time__seconds', 'Start_Hour', 'Start_DayOfWeek', 'Start_Month']
